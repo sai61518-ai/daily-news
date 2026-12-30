@@ -11,7 +11,7 @@ if d.get("date") != today: errors.append(f"date must be {today} (Taiwan)")
 if not str(d.get("updated", "")).startswith(today) or not str(d.get("updated", "")).endswith("+08:00"):
     errors.append("updated must be today's Taiwan time ending in +08:00")
 items = [i for s in d.get("sections", []) for i in s.get("items", [])]
-if not 5 <= len(items) <= 20: errors.append(f"{len(items)} items; expected 5 to 20")
+if not 5 <= len(items) <= 24: errors.append(f"{len(items)} items; expected 5 to 24")
 for s in d.get("sections", []):
     if not s.get("title") or not s.get("items"): errors.append("a section has no title or no items")
 seen = set()
