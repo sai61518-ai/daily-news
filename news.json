@@ -1,94 +1,84 @@
 {
  "version": 1,
- "date": "2026-12-30",
- "updated": "2026-12-30T15:03:43+08:00",
+ "date": "2026-12-31",
+ "updated": "2026-12-31T06:41:33+08:00",
  "sections": [
   {
    "title": "世界大事",
    "items": [
     {
-     "tag": "美洲",
-     "title": "美國空襲古巴，安理會吵三小時沒結論",
-     "text": "聯合國安理會 29 日為美軍空襲古巴開緊急會議，沒有通過任何決議。美國大使說空襲是為了摧毀無人機和飛彈設施；聯合國秘書長說這違反聯合國憲章，呼籲停手。美軍 28 日凌晨轟炸哈瓦那，古巴隨即宣布斷交。川普不排除再動手。",
-     "note": "說法不一：美國說古巴的武器構成威脅，古巴否認。",
-     "sources": [
-      {
-       "name": "聯合新聞網 12/30",
-       "url": "https://udn.com/news/story/125104/9969933"
-      },
-      {
-       "name": "中央社 12/30",
-       "url": "https://www.cna.com.tw/news/aopl/202612300010.aspx"
-      },
-      {
-       "name": "公視 12/29",
-       "url": "https://news.pts.org.tw/article/842170"
-      }
-     ]
-    },
-    {
-     "tag": "中東",
-     "title": "荷莫茲海峽又有油輪起火，油價反而小跌",
-     "text": "伊朗革命衛隊 29 日說，三艘油輪走了未經許可的航道，觸雷起火。不過運油的船仍持續通過，布蘭特原油當天收在每桶 89.37 美元，跌 0.87%。今年以來油價仍漲了近五成。",
-     "note": "尚待證實：觸雷是伊朗單方說法。",
-     "sources": [
-      {
-       "name": "美聯社 12/29（英文）",
-       "url": "https://www.news4jax.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
-      },
-      {
-       "name": "自由財經 12/30",
-       "url": "https://ec.ltn.com.tw/article/breakingnews/5687508"
-      }
-     ]
-    },
-    {
      "tag": "歐洲",
-     "title": "俄烏換俘 1,400 人，準備跨年停火",
-     "text": "川普說，雙方 30、31 日各釋放 700 名戰俘，新年停火從台灣時間 31 日清晨 5 點開始，為期 48 小時。烏克蘭總統澤倫斯基警告，俄羅斯可能趕在停火前大規模空襲。耶誕停火時，雙方都指控對方違規數百次。",
+     "title": "俄烏新年停火上路，前一刻還在互轟",
+     "text": "48 小時的新年停火，從台灣時間 31 日清晨 5 點 01 分開始。停火前雙方猛烈互攻，法新社統計超過 20 人喪生。俄國庫斯克州州長說當地 18 死 40 傷；烏克蘭說俄軍射了 50 多枚飛彈、約 350 架無人機，逾 40 萬戶停電。30 日雙方也各換回 350 名戰俘。",
+     "note": "傷亡和攻擊數字是雙方各自公布的。",
+     "sources": [
+      {
+       "name": "法新社／Yahoo 12/30（英文）",
+       "url": "https://www.yahoo.com/news/world/articles/ceasefire-between-russia-ukraine-begins-215115055.html"
+      },
+      {
+       "name": "中央社 12/31",
+       "url": "https://www.cna.com.tw/news/aopl/202612310003.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "美洲",
+     "title": "古巴反駁空襲理由，近六成美國人反對",
+     "text": "古巴總統 30 日說，美國拿來當證據的無人機很多是商用機型，威脅不到美國，還說部分被炸的是家電組裝廠。川普則說，目標是能直接威脅美國的無人機和無人艇。《華盛頓郵報》民調顯示，58% 美國人反對空襲，27% 支持。教宗也呼籲雙方對話。",
+     "note": "說法不一：被炸的地點是軍事設施還是工廠，美國和古巴各說各話。",
      "sources": [
       {
        "name": "中央社 12/30",
-       "url": "https://www.cna.com.tw/news/aopl/202612300002.aspx"
+       "url": "https://www.cna.com.tw/news/aopl/202612300319.aspx"
       },
       {
-       "name": "中央社 12/29",
-       "url": "https://www.cna.com.tw/news/aopl/202612290348.aspx"
+       "name": "中央社 12/31 民調",
+       "url": "https://www.cna.com.tw/news/aopl/202612310008.aspx"
+      },
+      {
+       "name": "中央社 12/30 教宗",
+       "url": "https://www.cna.com.tw/news/aopl/202612300286.aspx"
       }
      ]
     },
     {
      "tag": "中東",
-     "title": "葉門港口城市摩卡遭空襲，傳 37 死",
-     "text": "胡塞武裝的衛生部門說，28 日的空襲造成 37 死 12 傷，並指是沙烏地阿拉伯所為。沙國支持的葉門政府官員說，目標是武裝分子，不是平民。葉門戰火今年 7 月重燃。",
-     "note": "尚待證實：路透社無法獨立查證傷亡數字和經過。",
+     "title": "又有兩艘油輪遭擊中，油價卻續跌",
+     "text": "英國海事單位說，30 日有兩艘油輪被不明物體擊中，一艘在荷莫茲海峽，一艘在沙烏地阿拉伯的吉贊附近，船員都平安。不過美國原油庫存大增，壓過供應疑慮，布蘭特原油 30 日跌 2.6%，收在每桶 87.03 美元。",
+     "note": "還不清楚：這兩起攻擊是誰做的，目前沒有定論。",
      "sources": [
       {
-       "name": "路透社／Cyprus Mail 12/29（英文）",
-       "url": "https://cyprus-mail.com/2026/12/29/saudi-airstrike-kills-37-in-houthi-stronghold"
-      }
-     ]
-    },
-    {
-     "tag": "中東",
-     "title": "加薩停火中，仍有孩童中槍身亡",
-     "text": "加薩醫院人員說，一名 10 歲女孩在北部中槍身亡。巴勒斯坦通訊社說是以色列軍隊開的槍，以軍表示不知道有這起死亡。加薩衛生部統計，2025 年 10 月停火以來已有 1,851 名巴勒斯坦人喪生。",
-     "sources": [
+       "name": "Gulf News 12/30（英文）",
+       "url": "https://gulfnews.com/world/mena/us-iran-war-what-uae-residents-need-to-know-today-dec-30-2026-as-tanker-attacks-spread-1.500800225"
+      },
       {
-       "name": "美聯社 12/29（英文）",
-       "url": "https://www.news4jax.com/news/world/2026/12/29/10-year-old-palestinian-girl-killed-by-gunfire-in-gaza-and-other-mideast-news/"
+       "name": "中央社 12/31",
+       "url": "https://www.cna.com.tw/news/afe/202612310012.aspx"
       }
      ]
     },
     {
      "tag": "非洲",
-     "title": "蘇丹一座監獄，一週內至少 69 人死亡",
-     "text": "蘇丹醫師網絡說，21 到 27 日，達佛地區一座監獄爆發嚴重腹瀉，獄中缺乏醫療。監獄由正與政府軍交戰的「快速支援部隊」控制，該組織過去否認有系統地虐待平民。",
-     "note": "數字來自醫師團體，該團體呼籲獨立調查。",
+     "title": "蘇丹內戰恐多一條新戰線",
+     "text": "英國外交大臣 30 日說，與蘇丹政府軍交戰的「快速支援部隊」，正從鄰國衣索比亞境內攻進蘇丹東部的加達里夫州。聯合國資料顯示，數千人因此逃離家園。聯合國秘書長 28 日已呼籲立刻停止跨境攻擊。",
+     "note": "衣索比亞總理先前承諾，不讓人從境內攻打蘇丹；這篇報導沒有衣國的最新回應。",
      "sources": [
       {
-       "name": "半島電視台 12/29（英文）",
-       "url": "https://www.aljazeera.com/news/2026/12/29/at-least-69-die-in-sudans-rsf-run-prison-in-a-week-doctors-group-says"
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/aopl/202612300305.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "歐洲",
+     "title": "德國公寓爆炸倒塌，死亡增至 8 人",
+     "text": "德國西部城市勒沃庫森一棟公寓 28 日爆炸倒塌，救難人員 30 日找到最後一名失蹤者的遺體，死亡人數增為 8 人。警方正在調查一名 56 歲住戶，他也受了重傷，還在住院，暫時無法問話。",
+     "note": "還在調查：警方懷疑有人蓄意引爆，尚未定案。",
+     "sources": [
+      {
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/aopl/202612300273.aspx"
       }
      ]
     }
@@ -98,123 +88,77 @@
    "title": "錢與科技",
    "items": [
     {
-     "tag": "股市",
-     "title": "美股小跌，台股由黑翻紅",
-     "text": "美股 29 日收低，標普 500 跌 0.34%，那斯達克跌 0.61%，市場擔心 AI 投資何時才能回本。台股 30 日一度跌逾 400 點，最後漲 301 點，收在 39,075 點，台積電漲 1.64%。新台幣 30 日中午暫報 33.017 元兌 1 美元，變動不大。",
+     "tag": "美股",
+     "title": "美國可能再升息，道瓊跌破五萬點",
+     "text": "美國聯準會公布 12 月會議紀錄，幾乎所有官員都認為物價上漲的風險仍高，市場擔心明年繼續升息。美股 30 日連三天下跌，道瓊跌 0.98%，收在 49,962 點；標普 500 跌 0.84%，那斯達克跌 0.83%，輝達跌 2.46%。",
      "sources": [
       {
-       "name": "星島日報 12/29",
-       "url": "https://www.singtaousa.com/2026/12/29/news/usa/u-s-stocks-fell-for-two-days-in-a-row-and-the-10-year-treasury-bond-yield-exceeded-5/"
+       "name": "鉅亨網 12/31",
+       "url": "https://news.cnyes.com/news/id/6709348"
       },
       {
-       "name": "首爾經濟 12/30（英文）",
-       "url": "https://en.sedaily.com/world/2026/12/30/us-treasury-yield-tops-5-percent-on-ai-investment-worries"
-      },
-      {
-       "name": "中央社 12/30",
-       "url": "https://www.cna.com.tw/news/afe/202612300121.aspx"
-      },
-      {
-       "name": "中央社 12/30 匯市",
-       "url": "https://www.cna.com.tw/news/afe/202612300084.aspx"
+       "name": "風傳媒 12/31",
+       "url": "https://www.storm.mg/article/11196196"
       }
      ]
     },
     {
-     "tag": "晶片",
-     "title": "美國晶片管制法元旦生效",
-     "text": "這項法案限制先進晶片和製造設備賣到中國，也要求盟友在 150 天內配合。川普不簽署也不否決，法案因此自動生效。中國揚言反制。川普發文時把台灣說成中國，台灣外交部駁斥，重申「台灣就是台灣」。",
-     "note": "還要觀察：中國會怎麼反制、對台灣廠商影響多大，目前還不清楚。",
-     "sources": [
-      {
-       "name": "公視 12/28",
-       "url": "https://news.pts.org.tw/article/841923"
-      },
-      {
-       "name": "風傳媒 12/29",
-       "url": "https://www.storm.mg/article/11195352"
-      }
-     ]
-    },
-    {
-     "tag": "台灣",
-     "title": "中研院估台灣今年經濟成長 13.62%",
-     "text": "比 7 月的預測 10.16% 高出不少，主要靠 AI 帶動的出口和投資。明年預估成長 7.16%，速度會放慢。國發會 28 日也公布，11 月景氣燈號是代表熱絡的紅燈，已連續 12 個月，是史上最長紀錄。",
-     "note": "這是預測，不是最後的統計結果。中研院的數字也是國內主要機構中最高的。",
-     "sources": [
-      {
-       "name": "中央社 12/29",
-       "url": "https://www.cna.com.tw/news/afe/202612290099.aspx"
-      },
-      {
-       "name": "中央社 12/28",
-       "url": "https://www.cna.com.tw/news/afe/202612280167.aspx"
-      }
-     ]
-    },
-    {
-     "tag": "利率",
-     "title": "美國可能繼續升息，今晚看會議紀錄",
-     "text": "美國聯準會 12 月 9 日把利率升到 4% 至 4.25%，會議紀錄在台灣時間 31 日凌晨 3 點公布。市場估 1 月再升息的機率超過八成。美國十年期公債利率也升破 5%，代表借錢成本變貴。",
+     "tag": "匯率",
+     "title": "台股今天封關，新台幣今年貶近 5%",
+     "text": "31 日是台股和匯市今年最後交易日。新台幣 30 日收在 33.05 元兌 1 美元，結束連四天升值；外資當天賣超台股 164 億元。今年到 30 日為止，新台幣對美元貶 4.88%，日圓貶 3.63%，韓元則升 8.54%。",
      "sources": [
       {
        "name": "中央社 12/30",
-       "url": "https://www.cna.com.tw/news/afe/202612300068.aspx"
-      },
-      {
-       "name": "investingLive（英文）",
-       "url": "https://investinglive.com/central-banks/fed-minutes-preview-three-things-to-watch-as-markets-bet-on-a-january-rate-hike/"
-      },
-      {
-       "name": "星島日報 12/29",
-       "url": "https://www.singtaousa.com/2026/12/29/news/usa/u-s-stocks-fell-for-two-days-in-a-row-and-the-10-year-treasury-bond-yield-exceeded-5/"
+       "url": "https://www.cna.com.tw/news/afe/202612300249.aspx"
       }
      ]
     },
     {
-     "tag": "日本",
-     "title": "日股今年漲逾兩成，日圓卻更便宜",
-     "text": "日本股市 30 日是今年最後交易日，日經指數全年漲超過 20%。日圓今年對美元約貶 3.7%，7 月還跌到 40 年來最低。日本央行 12 月已升息到 1.5%，仍沒能讓日圓明顯轉強。",
+     "tag": "韓國",
+     "title": "三星股價一季跌 34%，26 年來最慘",
+     "text": "韓國股市 30 日今年收官。投資人擔心晶片降價、AI 熱潮能撐多久，三星第四季股價跌 34%，SK 海力士也是 18 年來最差的一季。韓股大盤第四季跌 24%，在全球主要股市中最慘，台股跌幅第二。不過韓股全年仍漲 23%。",
      "sources": [
       {
-       "name": "觀點網 12/30",
-       "url": "https://www.guandian.hk/article/20261230/10109749.html"
-      },
-      {
-       "name": "今周刊 12/18",
-       "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612180010/"
-      },
-      {
-       "name": "中央社 12/24",
-       "url": "https://www.cna.com.tw/news/afe/202612240172.aspx"
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/afe/202612303007.aspx"
       }
      ]
     },
     {
-     "tag": "資安",
-     "title": "MyData 約 45.9 萬戶戶籍資料疑外洩",
-     "text": "數發部 29 日致歉，說駭客繞過政府平台 MyData 的身分驗證，可能讀走戶籍資料，不含電話和銀行帳戶。30 日上午 10 點起，可到官方網站 check.moda.gov.tw 查自己有沒有受影響。數發部說不會用簡訊或電子郵件通知，收到這類訊息別點連結。",
-     "note": "還在調查：11 月初就有可疑讀取，12 月 16 日才發現，已交給調查局。",
+     "tag": "能源",
+     "title": "歐盟元旦起停買俄國液化天然氣",
+     "text": "歐盟從 2027 年 1 月 1 日起，禁止進口俄羅斯液化天然氣，秋天前再停掉經土耳其送來的管線天然氣。俄國占歐盟天然氣進口的比重，已從 2022 年的 45% 降到今年初的 12%。但歐洲庫存偏低，之後可能得花更多錢買現貨。",
      "sources": [
       {
-       "name": "自由財經 12/29",
-       "url": "https://ec.ltn.com.tw/article/breakingnews/5687024"
-      },
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/aopl/202612300282.aspx"
+      }
+     ]
+    },
+    {
+     "tag": "企業",
+     "title": "輝達增資台灣 15 億元，要蓋辦公大樓",
+     "text": "經濟部 30 日核准輝達增資台灣子公司 15 億元，用來取得土地使用權和興建辦公大樓。台廠也加碼海外：鴻海將投資美國 1.88 億美元，設 AI 機櫃實驗室和新產品產線，另外投資越南兩家子公司共 2.31 億美元，蓋伺服器相關工廠。",
+     "sources": [
       {
-       "name": "數位時代 12/30",
-       "url": "https://www.bnext.com.tw/article/93702/mydata-household-data-breach-check-2026"
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/afe/202612300269.aspx"
       }
      ]
     },
     {
      "tag": "科技",
-     "title": "Google 兩款 AI 模型的程式碼被偷",
-     "text": "Google 說，駭客利用與員工登入憑證有關的漏洞，在 24、25 日偷走兩款 Gemini 4 模型的程式碼副本，目前正與執法機關追查。",
-     "note": "還不清楚：Google 沒有說明被偷了多少。",
+     "title": "紐時：SpaceX 偷用對手的 AI 訓練 Grok",
+     "text": "《紐約時報》30 日報導，SpaceX 工程師暗中拿 Anthropic 的 AI 所給的答案，來訓練自家聊天機器人 Grok，這違反 Anthropic 的使用條款。Anthropic 抗議後，SpaceX 和特斯拉員工上個月被停用，計畫也喊停。",
+     "note": "報導引述現任和前任員工。馬斯克對報導提出異議，說兩家公司已經解決這件事。",
      "sources": [
       {
-       "name": "中央社 12/30",
-       "url": "https://www.cna.com.tw/news/ait/202612300006.aspx"
+       "name": "中央社 12/31",
+       "url": "https://www.cna.com.tw/news/aopl/202612310005.aspx"
+      },
+      {
+       "name": "鉅亨網 12/31",
+       "url": "https://news.cnyes.com/news/id/6709348"
       }
      ]
     }
@@ -225,59 +169,21 @@
    "items": [
     {
      "tag": "新遊戲",
-     "title": "一月有哪些遊戲要上市",
-     "text": "重頭戲是任天堂 Switch 2 的《密特羅德 絕境嗜生》，1 月 28 日發售，台灣時間 1 月 7 日晚上 10 點先播介紹節目。同月還有《Titan Quest 2》（19 日，PS5、Xbox、PC）、《Forza Horizon 6》PS5 版（26 日）和《Until Dawn 2》（28 日，PS5）。《戰鎚 40K：Dark Heresy》則延到 2 月 25 日。",
+     "title": "《史萊姆牧場2》一月登上 Switch 2",
+     "text": "養史萊姆、蓋農場的《史萊姆牧場2》（Slime Rancher 2）確定 1 月推出 Switch 2 版。韓國動作遊戲《龍之劍：覺醒》則宣布銷量突破 50 萬套，PS5 和 Switch 2 版正在準備；Steam 版 75 折到台灣時間 1 月 5 日凌晨 2 點。",
+     "note": "日期不一：《史萊姆牧場2》有 1 月 12 日和 13 日兩種說法。",
      "sources": [
       {
-       "name": "Ludens Media 12/16",
-       "url": "https://www.ludens.com.tw/metroid-ravenous-direct-2027-01-07/"
+       "name": "Nintendo Everything 12/28（英文）",
+       "url": "https://nintendoeverything.com/slime-rancher-2-confirmed-for-nintendo-switch-2/"
       },
       {
-       "name": "GameSpot 發售表（英文）",
-       "url": "https://www.gamespot.com/articles/2027-upcoming-games-release-schedule/"
+       "name": "Shattered 12/29（英文）",
+       "url": "https://shattered.io/slime-rancher-2-switch-2-january-2027-jan-12-vs-13-dates-dec-29/"
       },
       {
-       "name": "Gaming Route 12/29（英文）",
-       "url": "https://gamingroute.com/gaming-news-today-december-29-2026/"
-      }
-     ]
-    },
-    {
-     "tag": "新機",
-     "title": "華碩 ROG 下週發表新品，Steam Machine 可能漲價",
-     "text": "ROG 新品發表會在台灣時間 1 月 6 日上午 11 點直播，預告有電競筆電、螢幕和顯示卡。Valve 的客廳主機 Steam Machine 目前美國售價 1,049 美元起，1 月會再公布供貨和價格。Xbox 也將在 1 月 26 日推出農曆新年紅金配色手把，美國售價 79.99 美元。",
-     "note": "還不確定：ROG 沒透露型號和售價，Steam Machine 會不會漲、漲多少也還沒公布。",
-     "sources": [
-      {
-       "name": "Nasi Lemak Tech 12/24（英文）",
-       "url": "https://nasilemaktech.com/rog-ces-2027-gaming-hardware-showcase-january-5/"
-      },
-      {
-       "name": "Tom’s Guide 11/20（英文）",
-       "url": "https://www.tomsguide.com/gaming/valves-steam-machine-is-finally-available-for-immediate-purchase-without-a-waitlist-but-a-price-hike-is-coming-in-2027"
-      },
-      {
-       "name": "Gaming Route 12/29（英文）",
-       "url": "https://gamingroute.com/gaming-news-today-december-29-2026/"
-      }
-     ]
-    },
-    {
-     "tag": "電影",
-     "title": "《復仇者聯盟》新片連霸，跨年還有新片上",
-     "text": "《復仇者聯盟：末日崛起》上映兩週，全球票房約 15.4 億美元，連兩週拿下北美冠軍，台灣也正在上映。12 月 31 日台灣上映的有《憤怒鳥玩電影3》、《擺佈》、《跑趴男孩》和《正義女聲》。想看《野蠻遊戲》新片，要等到 1 月 27 日。",
-     "sources": [
-      {
-       "name": "民視 12/28",
-       "url": "https://www.ftvnews.com.tw/news/detail/2026C28W0029"
-      },
-      {
-       "name": "如履的電影筆記 12 月片單",
-       "url": "https://looryfilm.tw/2026-december-movies/"
-      },
-      {
-       "name": "TEEPR 12/28",
-       "url": "https://www.teepr.com/1975546/teepr/avengers-doomsday-box-office-jumanji-taiwan/"
+       "name": "4Gamers 12/30",
+       "url": "https://www.4gamers.com.tw/news/detail/84290/dragonsword-awakening-500k-sales-ps5-switch-2-japanese-voice"
       }
      ]
     }
@@ -287,36 +193,39 @@
    "title": "運動",
    "items": [
     {
-     "tag": "NBA",
-     "title": "勇士傳送走格林，換來戴維斯",
-     "text": "ESPN 記者 30 日報導，勇士和巫師談妥交易：效力勇士多年的格林、波爾辛吉斯、穆迪和 2032 年首輪選秀權送往巫師，換來 10 度入選明星賽的戴維斯，和柯瑞聯手。",
-     "note": "尚待證實：這是媒體報導，球隊還沒正式宣布，內容也可能擴大成三隊或四隊交易。",
+     "tag": "桌球",
+     "title": "林昀儒年度獎金第 8，進帳約 766 萬",
+     "text": "外媒整理的 WTT 2026 年度獎金榜，林昀儒拿到 23.9 萬美元，約新台幣 766 萬元，男女選手合計排第 8。他的年終世界排名是男單第 6，也是前十名裡唯一的台灣選手。日本的松島輝空獎金和男單排名都是第一。",
      "sources": [
       {
-       "name": "聯合新聞網 12/30",
-       "url": "https://udn.com/news/story/7002/9969822"
+       "name": "NOWnews 12/31",
+       "url": "https://nownews.com/news/6904932"
+      },
+      {
+       "name": "NOWnews 12/29",
+       "url": "https://nownews.com/news/6904370"
       }
      ]
     },
     {
-     "tag": "NBA",
-     "title": "唐西奇復出轟 40 分，湖人贏火箭",
-     "text": "湖人 30 日在主場以 131：113 擊敗火箭。唐西奇休息兩場後回歸，拿下 40 分、10 助攻。湖人戰績 25 勝 8 敗，排在西區第 2。",
+     "tag": "棒球",
+     "title": "陳偉殷加入大巨蛋台日傳奇賽",
+     "text": "日本職棒西武獅明年 2 月 27、28 日來台北大巨蛋，先後對上統一獅和中信兄弟。28 日賽後還有台日退役球星對戰，台灣隊新增陳偉殷、高國輝等人，西武隊則有陳偉殷的前隊友和田一浩。",
      "sources": [
       {
-       "name": "NOWnews 12/30",
-       "url": "https://www.nownews.com/news/6904843"
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/aspt/202612300190.aspx"
       }
      ]
     },
     {
-     "tag": "中職",
-     "title": "統一獅簽下世界大賽冠軍投手",
-     "text": "統一獅 28 日宣布簽下美國右投愛沃獅。他在大聯盟出賽 302 場，2016 年曾隨小熊隊拿下世界大賽冠軍，預計 2027 年 2 月中旬來台參加春訓。",
+     "tag": "籃球",
+     "title": "林庭謙歸隊，戰神止住三連敗",
+     "text": "TPBL 台北台新戰神 30 日在主場以 108：96 擊敗新竹攻城獅。林庭謙傷後回歸拿 15 分，洋將馬利 28 分、17 籃板，麥基也有 28 分，並在最後約 40 秒投進關鍵三分球。",
      "sources": [
       {
-       "name": "中央社 12/28",
-       "url": "https://www.cna.com.tw/news/aspt/202612280219.aspx"
+       "name": "中央社 12/30",
+       "url": "https://www.cna.com.tw/news/aspt/202612300323.aspx"
       }
      ]
     }
@@ -326,35 +235,35 @@
    "title": "輕鬆一下",
    "items": [
     {
-     "tag": "暖心",
-     "title": "教宗養狗了，是隻白色鬆獅犬",
-     "text": "教宗良十四世收到一隻名叫 Max 的小狗，平常由修女幫忙照顧，還會跟著去教宗的夏宮。教宗養寵物很少見，以前甚至有教宗禁止寵物進入梵蒂岡的建築。",
+     "tag": "可愛",
+     "title": "怕煙火的狗狗，跨年夜去機場避難",
+     "text": "跨年煙火常嚇壞狗狗，德國和瑞典有些機場乾脆在 31 日晚上 8 點到隔天凌晨 1 點開放航廈，讓飼主帶狗來躲噪音。斯德哥爾摩的機場主管說，這已經成了一些飼主的傳統，狗狗玩耍，主人也順便聊天交朋友。",
      "sources": [
       {
-       "name": "Taipei Times 12/30（英文）",
-       "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+       "name": "公視 12/30",
+       "url": "https://news.pts.org.tw/article/842410"
       }
      ]
     },
     {
      "tag": "溫暖",
-     "title": "12 歲女孩默默打掃被弄亂的無人商店",
-     "text": "韓國蔚山一間無人文具店被弄得滿地垃圾，一名 12 歲女學生主動整理商品、清掃地板，還傳簡訊請店主不要因此關店。店主後來請她和同學喝飲料，當地教育單位也頒獎表揚。",
+     "title": "被關兩年終於回家，他對鏡頭求婚",
+     "text": "30 歲的烏克蘭音樂人祖布里奇克，2024 年 12 月被俄軍俘虜，這次換俘終於獲釋。他一回國就唱起國歌，還對著鏡頭向家鄉的女友求婚，說最想當面再問她一次，希望她會答應。",
      "sources": [
       {
-       "name": "TVBS 12/29",
-       "url": "https://news.tvbs.com.tw/world/4072278"
+       "name": "中央社 12/31",
+       "url": "https://www.cna.com.tw/news/aopl/202612310011.aspx"
       }
      ]
     },
     {
-     "tag": "可愛",
-     "title": "水豚比賽泡湯，看誰泡最久",
-     "text": "日本五家動物園 1 月 9 日要連線舉行水豚泡湯大賽。上屆冠軍是長崎的「Purun」，泡了 1 小時 45 分；石川的「Shita」只泡了 17 秒，墊底。",
+     "tag": "人情味",
+     "title": "秋葉原七十年牛奶店，喝完最後一瓶",
+     "text": "東京秋葉原的老店「酪」賣日本各地的玻璃瓶裝牛奶，已經開了 70 多年，30 日營業後無限期休息。生意其實還在成長，但老闆明年 1 月就要滿 80 歲，考量自己和員工的健康，也要照顧家人，決定先停下來。",
      "sources": [
       {
-       "name": "mediadogs 12/27（日文）",
-       "url": "https://mediadogs.jp/2026/12/27/capybara-long-bath-2027/"
+       "name": "風傳媒 12/31",
+       "url": "https://www.storm.mg/article/11196196"
       }
      ]
     }
