@@ -1,7 +1,7 @@
 {
  "version": 1,
  "date": "2026-12-30",
- "updated": "2026-12-30T14:55:00+08:00",
+ "updated": "2026-12-30T14:56:13+08:00",
  "sections": [
   {
    "title": "世界大事",
@@ -172,6 +172,25 @@
      ]
     },
     {
+     "tag": "日本",
+     "title": "日股今年漲逾兩成，日圓卻更便宜",
+     "text": "日本股市 30 日是今年最後交易日，日經指數全年漲超過 20%。日圓今年對美元約貶 3.7%，7 月還跌到 40 年來最低。日本央行 12 月已升息到 1.5%，仍沒能讓日圓明顯轉強。",
+     "sources": [
+      {
+       "name": "觀點網 12/30",
+       "url": "https://www.guandian.hk/article/20261230/10109749.html"
+      },
+      {
+       "name": "今周刊 12/18",
+       "url": "https://www.businesstoday.com.tw/article/category/183025/post/202612180010/"
+      },
+      {
+       "name": "中央社 12/24",
+       "url": "https://www.cna.com.tw/news/afe/202612240172.aspx"
+      }
+     ]
+    },
+    {
      "tag": "資安",
      "title": "MyData 約 45.9 萬戶戶籍資料疑外洩",
      "text": "數發部 29 日致歉，說駭客繞過政府平台 MyData 的身分驗證，可能讀走戶籍資料，不含電話和銀行帳戶。30 日上午 10 點起，可到官方網站 check.moda.gov.tw 查自己有沒有受影響。數發部說不會用簡訊或電子郵件通知，收到這類訊息別點連結。",
@@ -275,6 +294,32 @@
       {
        "name": "Taipei Times 12/30（英文）",
        "url": "https://www.taipeitimes.com/News/world/archives/2026/12/30/2003870343"
+      }
+     ]
+    },
+    {
+     "tag": "溫暖",
+     "title": "12 歲女孩默默打掃被弄亂的無人商店",
+     "text": "韓國蔚山一間無人文具店被弄得滿地垃圾，一名 12 歲女學生主動整理商品、清掃地板，還傳簡訊請店主不要因此關店。店主後來請她和同學喝飲料，當地教育單位也頒獎表揚。",
+     "sources": [
+      {
+       "name": "TVBS 12/29",
+       "url": "https://news.tvbs.com.tw/world/4072278"
+      }
+     ]
+    },
+    {
+     "tag": "可愛",
+     "title": "水豚比賽泡湯，看誰泡最久",
+     "text": "日本五家動物園 1 月 9 日要連線舉行水豚泡湯大賽。上屆冠軍是長崎的「Purun」，泡了 1 小時 45 分；石川的代表「Shita」只泡 17 秒就起來了，今年要再挑戰一次。",
+     "sources": [
+      {
+       "name": "mediadogs 12/27（日文）",
+       "url": "https://mediadogs.jp/2026/12/27/capybara-long-bath-2027/"
+      },
+      {
+       "name": "北國新聞（日文）",
+       "url": "https://news.yahoo.co.jp/articles/3128aaaaeb85aee35651eb160327303cb3ffb7bb"
       }
      ]
     }
