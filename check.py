@@ -11,7 +11,11 @@ if d.get("date") != today: errors.append(f"date must be {today} (Taiwan)")
 if not str(d.get("updated", "")).startswith(today) or not str(d.get("updated", "")).endswith("+08:00"):
     errors.append("updated must be today's Taiwan time ending in +08:00")
 items = [i for s in d.get("sections", []) for i in s.get("items", [])]
-if not 5 <= len(items) <= 24: errors.append(f"{len(items)} items; expected 5 to 24")
+TOPICS = ["世界", "台灣", "經濟", "科技", "健康", "寵物", "旅遊", "遊戲", "電影", "運動", "輕鬆一下"]
+if not 5 <= len(items) <= 32: errors.append(f"{len(items)} items; expected 5 to 32")
+if d.get("topics") != TOPICS: errors.append(f"topics must be {TOPICS}")
+titles = [s.get("title") for s in d.get("sections", [])]
+if titles != [t for t in TOPICS if t in titles]: errors.append("section titles must come from topics, in that order, each once")
 for s in d.get("sections", []):
     if not s.get("title") or not s.get("items"): errors.append("a section has no title or no items")
 seen = set()
